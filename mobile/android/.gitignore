@@ -1,11 +1,9 @@
-gradle-wrapper.jar
 /.gradle
 /captures/
-/gradlew
-/gradlew.bat
 /local.properties
 GeneratedPluginRegistrant.java
 .cxx/
+# gradlew + gradle-wrapper.jar SÍ van al repo (necesarios para CI)
 
 # Remember to never publicly share your keystore.
 # See https://flutter.dev/to/reference-keystore
