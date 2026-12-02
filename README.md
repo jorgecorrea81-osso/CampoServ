@@ -5,6 +5,16 @@ Panel web (coordinación) + app Android (técnicos) sobre el mismo backend Supab
 
 Documento de requerimientos: [`docs/requerimientos.md`](docs/requerimientos.md)
 
+## Producción
+
+| Entregable | URL / ubicación |
+|---|---|
+| Panel web (Vercel) | https://web-six-omega-2iwnlnztpr.vercel.app/ |
+| APK Android | GitHub Actions → artifact `camposerv-apk` / GitHub Releases |
+| Backend | Supabase (mismo proyecto para web y app) |
+
+Cada push a `main` redepliega el panel automáticamente (HU-01).
+
 ## Arquitectura
 
 ```
