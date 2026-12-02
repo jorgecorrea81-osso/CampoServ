@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import 'leaflet/dist/leaflet.css';
+
+:root {
+	--brand: #0f4c5c;
+	--brand-accent: #e36414;
+	--surface: #f8fafc;
+}
+
+body {
+	font-family: 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+	background: radial-gradient(circle at top left, #e8f1f4 0%, var(--surface) 45%, #eef2f7 100%);
+}
+
+.estado-ASIGNADA {
+	@apply bg-blue-100 text-blue-800;
+}
+.estado-EN_SITIO {
+	@apply bg-orange-100 text-orange-800;
+}
+.estado-COMPLETADA {
+	@apply bg-green-100 text-green-800;
+}
+.estado-CANCELADA {
+	@apply bg-slate-200 text-slate-700;
+}

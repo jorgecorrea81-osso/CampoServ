@@ -1,0 +1,65 @@
+# Toolchain local (Node portable)
+.tools/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+**/android/.gradle/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/ios/Pods/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+web/.env
+web/.env.*
+!web/.env.example
+
+# SvelteKit / Vite
+web/.svelte-kit/
+web/build/
+web/.vercel/
+web/.netlify/
+web/dist/
+
+# Flutter
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.metadata
+mobile/**/*.iml
+mobile/**/Generated.xcconfig
+mobile/**/flutter_export_environment.sh
+mobile/android/.kotlin/
+mobile/android/**/hs_err_pid*.log
+mobile/android/**/*.hprof
+*.apk
+*.aab
+*.ipa
+*.hprof
+*.salive
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs / coverage
+*.log
+coverage/
+.nyc_output/
+
+# Supabase local
+supabase/.branches
+supabase/.temp

@@ -1,0 +1,10 @@
+# Configuración mínima de referencia para Supabase CLI (opcional).
+# El MVP puede aplicarse pegando la migración en el SQL Editor del dashboard.
+
+project_id = "camposerv"
+
+[db]
+major_version = 15
+
+[auth]
+enabled = true
