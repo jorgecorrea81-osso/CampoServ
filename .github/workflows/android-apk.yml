@@ -24,27 +24,26 @@ jobs:
           java-version: '17'
           cache: gradle
 
-      - uses: android-actions/setup-android@v3
-
-      - name: Accept Android licenses
-        run: yes | sdkmanager --licenses >/dev/null || true
-
-      - name: Install NDK (match app/build.gradle.kts)
-        run: sdkmanager "ndk;28.1.13356709"
-
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
           cache: true
 
+      - name: Make gradlew executable
+        run: chmod +x android/gradlew
+
       - name: Flutter pub get
         run: flutter pub get
 
+      # Evita pelear con sdkmanager/NDK del host: Flutter descarga lo necesario
       - name: Build release APK
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
+          set -e
+          echo "SUPABASE_URL set? $([ -n "$SUPABASE_URL" ] && echo yes || echo NO)"
+          echo "SUPABASE_ANON_KEY set? $([ -n "$SUPABASE_ANON_KEY" ] && echo yes || echo NO)"
           flutter build apk --release \
             --dart-define=SUPABASE_URL=${SUPABASE_URL} \
             --dart-define=SUPABASE_ANON_KEY=${SUPABASE_ANON_KEY}

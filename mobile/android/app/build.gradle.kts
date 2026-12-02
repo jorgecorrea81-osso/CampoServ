@@ -7,8 +7,8 @@ plugins {
 android {
     namespace = "com.example.camposerv_mobile"
     compileSdk = flutter.compileSdkVersion
-    // NDK instalado localmente (r28b = 28.1.x). Evita que Flutter intente bajar 28.2.
-    ndkVersion = "28.1.13356709"
+    // En CI Flutter/AGP resuelven el NDK; fijar 28.1 rompía el workflow en GitHub.
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
