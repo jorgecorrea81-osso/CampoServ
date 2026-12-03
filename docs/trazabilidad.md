@@ -14,9 +14,9 @@ Panel: https://camposerv-sinsa.vercel.app/
 | HU-04 | Plantas + Nominatim + geocerca | `routes/plantas/`, `nominatim.ts`, `MapaPlanta.svelte` | [03-planta-mapa.png](demo/03-planta-mapa.png) |
 | HU-05 | Orden + Open-Meteo | `ordenes/nueva/`, `openmeteo.ts` | Crear orden en panel; clima en detalle |
 | HU-06 | Tablero + detalle | `+page.svelte`, `ordenes/[id]/` | [02-tablero-web.png](demo/02-tablero-web.png) · [06-detalle-completada.png](demo/06-detalle-completada.png) |
-| HU-07 | Mis órdenes | `OrdenesPage` | APK · [capturas-movil.md](demo/capturas-movil.md) |
-| HU-08 | Check-in ≤ 150 m | `_checkIn` + Geolocator | `mobile/test/geocerca_test.dart` · `web` `npm run test:geocerca` · captura móvil |
-| HU-09 | Fotos + cierre | cámara + Storage | [06-detalle-completada.png](demo/06-detalle-completada.png) · captura móvil |
+| HU-07 | Mis órdenes | `OrdenesPage` | [04-app-ordenes.jpg](demo/04-app-ordenes.jpg) |
+| HU-08 | Check-in ≤ 150 m | `_checkIn` + Geolocator | [05-checkin-fuera.jpg](demo/05-checkin-fuera.jpg) · [05-checkin.jpg](demo/05-checkin.jpg) · tests geocerca |
+| HU-09 | Fotos + cierre | cámara + Storage | [05b-fotos-cierre.jpg](demo/05b-fotos-cierre.jpg) · [05c-cerrar-orden.jpg](demo/05c-cerrar-orden.jpg) · [06-detalle-completada.png](demo/06-detalle-completada.png) |
 | HU-10 | Correo servidor | `enviar_reporte` + Resend | [resend-evidencia.md](demo/resend-evidencia.md) · OS-01001 enviado |
 | HU-11 | Realtime tablero | publication + channel | [defensa-tecnicas.md](defensa-tecnicas.md) · [02-tablero-web.png](demo/02-tablero-web.png) |
 

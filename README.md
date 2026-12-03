@@ -80,9 +80,9 @@ Detalle ampliado: [`docs/trazabilidad.md`](docs/trazabilidad.md).
 | HU-04 | Plantas + mapa | Hecho | [Mapa/geocerca](docs/demo/03-planta-mapa.png) |
 | HU-05 | Orden + clima | Hecho | Panel → Nueva orden (Open-Meteo) |
 | HU-06 | Tablero / detalle | Hecho | [Tablero](docs/demo/02-tablero-web.png) · [Detalle](docs/demo/06-detalle-completada.png) |
-| HU-07 | Mis órdenes | Hecho | APK · captura `04-app-ordenes.png` (ver guía móvil) |
-| HU-08 | Check-in 150 m | Hecho | Tests geocerca + captura `05-checkin.png` |
-| HU-09 | Fotos y cierre | Hecho | [Detalle COMPLETADA](docs/demo/06-detalle-completada.png) · captura `05b-fotos-cierre.png` |
+| HU-07 | Mis órdenes | Hecho | [Lista app](docs/demo/04-app-ordenes.jpg) · [Login app](docs/demo/04b-login-app.jpg) |
+| HU-08 | Check-in 150 m | Hecho | [Fuera geocerca](docs/demo/05-checkin-fuera.jpg) · [Dentro / llegada](docs/demo/05-checkin.jpg) |
+| HU-09 | Fotos y cierre | Hecho | [Fotos EN_SITIO](docs/demo/05b-fotos-cierre.jpg) · [Cerrar orden](docs/demo/05c-cerrar-orden.jpg) · [Detalle web](docs/demo/06-detalle-completada.png) |
 | HU-10 | Correo Resend | Hecho | [resend-evidencia.md](docs/demo/resend-evidencia.md) |
 | HU-11 | Realtime | Hecho | Tablero sin recargar · [defensa](docs/defensa-tecnicas.md) |
 
