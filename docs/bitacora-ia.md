@@ -113,10 +113,10 @@ Trazabilidad HU → código → evidencia: [`trazabilidad.md`](trazabilidad.md).
 
 ## 7. Pendiente / mejoras
 
-- Video demo ≤ 5 minutos (entregable de rúbrica).
-- Historias opcionales HU-12…HU-19 si hay tiempo.
-- Capturas adicionales de la app en el celular.
-- Dominio propio en Resend (opcional; no requerido para la demo free).
+- Video demo ≤ 5 minutos (pegar URL en README; guion en `docs/demo/guion-video.md`).
+- Capturas del APK (`04-app-ordenes`, `05-checkin`, `05b-fotos-cierre`).
+- Alias de dominio estable en Vercel (Settings → Domains).
+- Opcionales restantes HU-12…16; dominio propio en Resend si se quiere correo a cualquier cliente.
 
 ---
 

@@ -1,4 +1,17 @@
-# Prueba manual / checklist de RLS
+# Prueba RLS
+
+**Automatizada (preferida):**
+
+```bash
+node scripts/test-rls.mjs
+```
+
+Log de una corrida exitosa: [`docs/demo/rls-test-log.md`](../../docs/demo/rls-test-log.md).  
+SQL de apoyo: [`rls_policies.sql`](rls_policies.sql).
+
+---
+
+## Checklist manual (alternativa)
 
 Objetivo: demostrar que un técnico **no** lee órdenes ajenas (RNF-03 / HU-03).
 

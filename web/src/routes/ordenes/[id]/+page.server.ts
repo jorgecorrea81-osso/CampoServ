@@ -168,6 +168,39 @@ export const actions: Actions = {
 		);
 	},
 
+	cancelar: async ({ request, locals, params }) => {
+		if (locals.perfil?.rol !== 'coordinador') {
+			return fail(403, { message: 'No autorizado.' });
+		}
+
+		const form = await request.formData();
+		const motivo = String(form.get('motivo_cancelacion') ?? '').trim();
+		if (!motivo) {
+			return fail(400, { message: 'Indica el motivo de cancelación.' });
+		}
+
+		const { data: orden } = await locals.supabase
+			.from('ordenes')
+			.select('estado')
+			.eq('id', params.id)
+			.single();
+
+		if (!orden || orden.estado !== 'ASIGNADA') {
+			return fail(400, { message: 'Solo se pueden cancelar órdenes en estado ASIGNADA.' });
+		}
+
+		const { error: upErr } = await locals.supabase
+			.from('ordenes')
+			.update({ estado: 'CANCELADA', motivo_cancelacion: motivo })
+			.eq('id', params.id);
+
+		if (upErr) {
+			return fail(500, { message: upErr.message });
+		}
+
+		throw redirect(303, `/ordenes/${params.id}`);
+	},
+
 	enviar_reporte: async ({ locals, params }) => {
 		if (locals.perfil?.rol !== 'coordinador') {
 			return fail(403, { message: 'No autorizado.' });

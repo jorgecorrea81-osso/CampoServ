@@ -5,7 +5,8 @@
 <div class="mb-6">
 	<h1 class="text-2xl font-semibold text-[var(--brand)]">Nueva orden</h1>
 	<p class="text-sm text-slate-600">
-		Al guardar se consulta Open-Meteo y se guarda el pronóstico (solo fechas dentro de ~16 días).
+		Al guardar se consulta Open-Meteo (clima) y Nager.Date (feriado en México, HU-17). El pronóstico
+		solo cubre ~16 días.
 	</p>
 </div>
 

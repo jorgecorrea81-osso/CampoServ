@@ -3,6 +3,7 @@ import 'package:geolocator/geolocator.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 /// URL de producción CampoServ (anon). Nunca service role.
 /// El APK de Release se generó con --dart-define apuntando a este mismo proyecto.
@@ -355,6 +356,20 @@ class _OrdenDetallePageState extends State<OrdenDetallePage> {
     }
   }
 
+  Future<void> _comoLlegar() async {
+    final planta = orden?['planta'] as Map<String, dynamic>?;
+    if (planta == null) return;
+    final lat = (planta['latitud'] as num).toDouble();
+    final lng = (planta['longitud'] as num).toDouble();
+    final uri = Uri.parse(
+      'https://www.google.com/maps/dir/?api=1&destination=$lat,$lng&travelmode=driving',
+    );
+    final ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    if (!ok && mounted) {
+      setState(() => message = 'No se pudo abrir la navegación.');
+    }
+  }
+
   Future<void> _cerrar() async {
     final evidencias = List<Map<String, dynamic>>.from(orden?['evidencias'] ?? []);
     final tieneAntes = evidencias.any((e) => e['etiqueta'] == 'Antes');
@@ -410,6 +425,12 @@ class _OrdenDetallePageState extends State<OrdenDetallePage> {
             )
           else
             const Text('Pronóstico no disponible'),
+          const SizedBox(height: 12),
+          OutlinedButton.icon(
+            onPressed: _comoLlegar,
+            icon: const Icon(Icons.navigation),
+            label: const Text('Cómo llegar'),
+          ),
           const SizedBox(height: 16),
           if (estado == 'ASIGNADA') ...[
             Text(

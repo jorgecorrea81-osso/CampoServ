@@ -12,16 +12,17 @@ Variables **ya configuradas** en el proyecto de Vercel del panel (no hay que “
 | `PUBLIC_SUPABASE_ANON_KEY` | Configurada | Pública |
 | `SUPABASE_SERVICE_ROLE_KEY` | Opcional en hosting; usada en scripts locales | Nunca en el APK |
 
-## Dominio verificado
+## Limitación explícita (capa free sin dominio)
 
-En la **capa gratuita de Resend sin dominio propio**:
+| Aspecto | Situación CampoServ |
+|---|---|
+| Remitente | `onboarding@resend.dev` |
+| Dominio propio verificado | **No** (costo $0) |
+| Quién sí recibe el correo | El **dueño de la cuenta Resend** (Outlook del estudiante) |
+| Correos a clientes arbitrarios | Pueden fallar hasta verificar un dominio en Resend |
 
-- El remitente válido es `onboarding@resend.dev`.
-- Los destinos confiables son el correo de la cuenta Resend (en este piloto: buzón Outlook del estudiante).
-- **No** se requiere dominio verificado para demostrar HU-10 en la demo académica (supuesto 6 del documento de requerimientos).
-
-El código usa `env.REPORT_FROM_EMAIL ?? 'onboarding@resend.dev'` en  
-`web/src/routes/ordenes/[id]/+page.server.ts` → acción `enviar_reporte`.
+Alineado con el **supuesto 6** de `docs/requerimientos.md` (demo con correo real recibido).  
+Código: `REPORT_FROM_EMAIL ?? 'onboarding@resend.dev'` en `enviar_reporte`.
 
 ## Evidencia de envío exitoso
 

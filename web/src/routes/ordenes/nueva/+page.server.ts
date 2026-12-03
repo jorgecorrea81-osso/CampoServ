@@ -1,4 +1,5 @@
 import { fail, redirect } from '@sveltejs/kit';
+import { avisoFeriadoMexico } from '$lib/apis/nager';
 import { alertaClimaExtremo, fetchPronostico } from '$lib/apis/openmeteo';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -41,8 +42,12 @@ export const actions: Actions = {
 			return fail(400, { message: 'Planta no encontrada.' });
 		}
 
-		const clima = await fetchPronostico(planta.latitud, planta.longitud, fecha_programada);
+		const [clima, feriado] = await Promise.all([
+			fetchPronostico(planta.latitud, planta.longitud, fecha_programada),
+			avisoFeriadoMexico(fecha_programada)
+		]);
 		const alerta =
+			feriado ??
 			alertaClimaExtremo(clima.tempMax, clima.tempMin) ??
 			(!clima.disponible ? clima.motivo : null);
 

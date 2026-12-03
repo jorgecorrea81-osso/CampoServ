@@ -68,6 +68,23 @@
 					Guardar cambios
 				</button>
 			</form>
+
+			<form method="POST" action="?/cancelar" class="mt-4 space-y-2 border-t border-slate-100 pt-4">
+				<h2 class="font-medium text-slate-800">Cancelar orden (HU-18)</h2>
+				<label class="block">
+					<span class="mb-1 block text-slate-600">Motivo</span>
+					<textarea
+						class="w-full rounded-md border px-3 py-2"
+						name="motivo_cancelacion"
+						rows="2"
+						required
+						placeholder="Ej. cliente reprogramó la visita"
+					></textarea>
+				</label>
+				<button class="rounded-md border border-slate-300 px-4 py-2 text-slate-700 hover:bg-slate-50" type="submit">
+					Cancelar orden
+				</button>
+			</form>
 		{:else}
 			<p><span class="text-slate-500">Planta:</span> {o.planta?.nombre}</p>
 			<p><span class="text-slate-500">Cliente:</span> {o.planta?.cliente}</p>
@@ -78,6 +95,9 @@
 		<p><span class="text-slate-500">Llegada:</span> {fmtDt(o.llegada_at)}</p>
 		<p><span class="text-slate-500">Cierre:</span> {fmtDt(o.cierre_at)}</p>
 		<p><span class="text-slate-500">Notas:</span> {o.notas ?? '—'}</p>
+		{#if o.estado === 'CANCELADA'}
+			<p><span class="text-slate-500">Motivo cancelación:</span> {o.motivo_cancelacion ?? '—'}</p>
+		{/if}
 	</section>
 
 	<section class="space-y-2 rounded-lg border border-slate-200 bg-white p-4 text-sm shadow-sm">
