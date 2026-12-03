@@ -113,9 +113,7 @@ Trazabilidad HU → código → evidencia: [`trazabilidad.md`](trazabilidad.md).
 
 ## 7. Pendiente / mejoras
 
-- Video demo ≤ 5 minutos (pegar URL en README; guion en `docs/demo/guion-video.md`).
-- Capturas del APK (`04-app-ordenes`, `05-checkin`, `05b-fotos-cierre`).
-- Alias de dominio estable en Vercel (Settings → Domains).
+- Video demo: https://drive.google.com/file/d/1KfcuMjCyjaok4y2YLh0Mcod2CdY1k0F-/view?usp=sharing
 - Opcionales restantes HU-12…16; dominio propio en Resend si se quiere correo a cualquier cliente.
 
 ---

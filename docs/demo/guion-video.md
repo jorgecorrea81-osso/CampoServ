@@ -1,5 +1,7 @@
 # Guion video demo (≤ 5 minutos)
 
+**Video entregado:** https://drive.google.com/file/d/1KfcuMjCyjaok4y2YLh0Mcod2CdY1k0F-/view?usp=sharing
+
 Graba pantalla del PC (panel) + celular a la vista (o captura de pantalla del teléfono).  
 Sube a Google Drive o YouTube (no listado) y pega la URL en el README.
 

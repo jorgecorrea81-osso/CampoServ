@@ -30,4 +30,4 @@
 | `rls-test-log.md` | RLS automatizado PASS |
 | `guion-video.md` | Guion ≤ 5 min |
 
-**Pendiente:** pegar URL del video en el README.
+**Video demo:** https://drive.google.com/file/d/1KfcuMjCyjaok4y2YLh0Mcod2CdY1k0F-/view?usp=sharing

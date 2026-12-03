@@ -115,7 +115,7 @@ Tras `flutter pub get` (HU-19): rebuild del APK si quieres redistribuir con “C
 
 ## 6. Video demo
 
-> **Video:** _(pegar aquí la URL de Drive/YouTube)_  
+> **Video demo (≤ 5 min):** https://drive.google.com/file/d/1KfcuMjCyjaok4y2YLh0Mcod2CdY1k0F-/view?usp=sharing
 
 Guion minuto a minuto: [`docs/demo/guion-video.md`](docs/demo/guion-video.md).
 
