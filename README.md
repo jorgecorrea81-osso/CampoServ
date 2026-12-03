@@ -10,10 +10,11 @@ Documento de requerimientos: [`docs/requerimientos.md`](docs/requerimientos.md)
 | Entregable | URL / ubicación |
 |---|---|
 | Panel web (Vercel) | https://web-six-omega-2iwnlnztpr.vercel.app/ |
-| APK Android | GitHub Actions → artifact `camposerv-apk` / GitHub Releases |
+| Release Android (HU-02) | https://github.com/jorgecorrea81-osso/CampoServ/releases/tag/v1.0.0 |
+| Descarga directa del APK | https://github.com/jorgecorrea81-osso/CampoServ/releases/download/v1.0.0/app-release_085109.apk |
 | Backend | Supabase (mismo proyecto para web y app) |
 
-Cada push a `main` redepliega el panel automáticamente (HU-01).
+Cada push a `main` redepliega el panel automáticamente (HU-01). El APK apunta al backend de producción.
 
 ## Arquitectura
 
