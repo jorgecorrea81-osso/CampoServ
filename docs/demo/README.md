@@ -9,6 +9,7 @@
 | `03-planta-mapa.png` | HU-04 geocerca |
 | `03b-plantas-alta.png` | HU-04 alta |
 | `06-detalle-completada.png` | HU-06 / HU-09 / HU-10 |
+| `07-correo.jpg` | HU-10 correo recibido (OS-01005) |
 
 ## App móvil (técnico)
 

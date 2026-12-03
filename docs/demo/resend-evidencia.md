@@ -34,14 +34,15 @@ En producción, la orden **OS-01001** (estado COMPLETADA) muestra en el detalle 
 Eso demuestra que `enviar_reporte` con Resend corrió en Vercel con `RESEND_API_KEY` y `REPORT_FROM_EMAIL=onboarding@resend.dev`.  
 El correo de prueba llegó al buzón registrado en Resend (Outlook del estudiante; ver bitácora).
 
-Captura: `docs/demo/06-detalle-completada.png` (orden COMPLETADA en prod).
+Capturas:
+
+- `docs/demo/06-detalle-completada.png` — orden COMPLETADA en el panel
+- `docs/demo/07-correo.jpg` — correo real en Outlook (`Reporte de servicio OS-01005 — CampoServ`, From `onboarding@resend.dev`, To `jorgecorrea81@outlook.com`, con links Antes/Después)
 
 **Cómo reproducir:**
 
 1. Entra como `coord@sinsa.demo` / `Demo1234!`.
-2. Abre una orden en estado COMPLETADA (o ciérrala antes desde la app).
-3. Asegúrate de que `plantas.correo_contacto` sea un destino permitido por Resend (el Outlook de la cuenta).
+2. Abre una orden COMPLETADA.
+3. `plantas.correo_contacto` = correo del dueño Resend (Outlook de la cuenta).
 4. Pulsa **Enviar reporte al cliente**.
-5. Verifica el correo y que `reporte_enviado_at` quede marcado en el detalle.
-
-Captura sugerida a añadir: `docs/demo/07-correo.png` (inbox con el asunto `Reporte de servicio OS-…`).
+5. Verifica el buzón y `reporte_enviado_at` en el detalle.

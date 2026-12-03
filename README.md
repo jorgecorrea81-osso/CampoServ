@@ -83,7 +83,7 @@ Detalle ampliado: [`docs/trazabilidad.md`](docs/trazabilidad.md).
 | HU-07 | Mis órdenes | Hecho | [Lista app](docs/demo/04-app-ordenes.jpg) · [Login app](docs/demo/04b-login-app.jpg) |
 | HU-08 | Check-in 150 m | Hecho | [Fuera geocerca](docs/demo/05-checkin-fuera.jpg) · [Dentro / llegada](docs/demo/05-checkin.jpg) |
 | HU-09 | Fotos y cierre | Hecho | [Fotos EN_SITIO](docs/demo/05b-fotos-cierre.jpg) · [Cerrar orden](docs/demo/05c-cerrar-orden.jpg) · [Detalle web](docs/demo/06-detalle-completada.png) |
-| HU-10 | Correo Resend | Hecho | [resend-evidencia.md](docs/demo/resend-evidencia.md) |
+| HU-10 | Correo Resend | Hecho | [Correo recibido](docs/demo/07-correo.jpg) · [resend-evidencia.md](docs/demo/resend-evidencia.md) |
 | HU-11 | Realtime | Hecho | Tablero sin recargar · [defensa](docs/defensa-tecnicas.md) |
 
 ### Opcionales (puntos extra) implementadas

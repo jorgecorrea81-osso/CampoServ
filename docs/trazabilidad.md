@@ -17,7 +17,7 @@ Panel: https://camposerv-sinsa.vercel.app/
 | HU-07 | Mis órdenes | `OrdenesPage` | [04-app-ordenes.jpg](demo/04-app-ordenes.jpg) |
 | HU-08 | Check-in ≤ 150 m | `_checkIn` + Geolocator | [05-checkin-fuera.jpg](demo/05-checkin-fuera.jpg) · [05-checkin.jpg](demo/05-checkin.jpg) · tests geocerca |
 | HU-09 | Fotos + cierre | cámara + Storage | [05b-fotos-cierre.jpg](demo/05b-fotos-cierre.jpg) · [05c-cerrar-orden.jpg](demo/05c-cerrar-orden.jpg) · [06-detalle-completada.png](demo/06-detalle-completada.png) |
-| HU-10 | Correo servidor | `enviar_reporte` + Resend | [resend-evidencia.md](demo/resend-evidencia.md) · OS-01001 enviado |
+| HU-10 | Correo servidor | `enviar_reporte` + Resend | [07-correo.jpg](demo/07-correo.jpg) · [resend-evidencia.md](demo/resend-evidencia.md) |
 | HU-11 | Realtime tablero | publication + channel | [defensa-tecnicas.md](defensa-tecnicas.md) · [02-tablero-web.png](demo/02-tablero-web.png) |
 
 ## Opcionales implementadas
