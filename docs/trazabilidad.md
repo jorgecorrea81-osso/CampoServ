@@ -2,13 +2,13 @@
 
 Fuente: [`requerimientos.md`](requerimientos.md).  
 Repo público: https://github.com/jorgecorrea81-osso/CampoServ  
-Panel: https://web-six-omega-2iwnlnztpr.vercel.app/
+Panel: https://camposerv-sinsa.vercel.app/
 
 ## Obligatorias
 
 | ID | Requisito | Implementación | Evidencia |
 |---|---|---|---|
-| HU-01 | Deploy automático HTTPS | Vercel ↔ `main` | https://web-six-omega-2iwnlnztpr.vercel.app/ |
+| HU-01 | Deploy automático HTTPS | Vercel ↔ `main` | https://camposerv-sinsa.vercel.app/ |
 | HU-02 | APK en Releases → prod | GitHub Release `v1.0.0` | https://github.com/jorgecorrea81-osso/CampoServ/releases/tag/v1.0.0 · APK contiene `sumbrduacqqgipftztqj.supabase.co` |
 | HU-03 | Login + roles + RLS | `web/.../login`, `mobile/lib/main.dart`, migración RLS | [01-login-web.png](demo/01-login-web.png) · [rls-test-log.md](demo/rls-test-log.md) · `node scripts/test-rls.mjs` |
 | HU-04 | Plantas + Nominatim + geocerca | `routes/plantas/`, `nominatim.ts`, `MapaPlanta.svelte` | [03-planta-mapa.png](demo/03-planta-mapa.png) |

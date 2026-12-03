@@ -20,7 +20,8 @@ Panel web (coordinación) + app Android (técnicos) · mismo backend Supabase.
 
 | Entregable | URL |
 |---|---|
-| **Panel web (canónico)** | https://web-six-omega-2iwnlnztpr.vercel.app/ |
+| **Panel web (canónico)** | https://camposerv-sinsa.vercel.app/ |
+| Panel web (alias anterior) | https://web-six-omega-2iwnlnztpr.vercel.app/ |
 | Release + APK (HU-02) | https://github.com/jorgecorrea81-osso/CampoServ/releases/tag/v1.0.0 |
 | Descarga APK | https://github.com/jorgecorrea81-osso/CampoServ/releases/download/v1.0.0/app-release_085109.apk |
 | Backend | `https://sumbrduacqqgipftztqj.supabase.co` |
@@ -29,12 +30,8 @@ Cada push a `main` redepliega el panel (HU-01). El APK incluye esa URL de Supaba
 
 ### Dominio estable en Vercel
 
-La URL `*.vercel.app` con sufijo de proyecto es la de producción actual y es válida.  
-Para un nombre fijo (recomendado en la rúbrica):
-
-1. Vercel → este proyecto → **Settings → Domains**
-2. Añade p. ej. `camposerv-sinsa.vercel.app` (debe apuntar a **este** proyecto, no a otro)
-3. Sustituye la fila “Panel web” de la tabla de arriba por ese dominio
+Dominio de producción: **https://camposerv-sinsa.vercel.app/**  
+(Configurado en Vercel → Settings → Domains → Production; el alias con hash sigue activo.)
 
 ### Variables ya configuradas en Vercel
 
@@ -77,7 +74,7 @@ Detalle ampliado: [`docs/trazabilidad.md`](docs/trazabilidad.md).
 
 | ID | Historia | Estado | Evidencia |
 |---|---|---|---|
-| HU-01 | Deploy web | Hecho | [Panel Vercel](https://web-six-omega-2iwnlnztpr.vercel.app/) |
+| HU-01 | Deploy web | Hecho | [Panel Vercel](https://camposerv-sinsa.vercel.app/) |
 | HU-02 | APK Releases | Hecho | [Release v1.0.0](https://github.com/jorgecorrea81-osso/CampoServ/releases/tag/v1.0.0) |
 | HU-03 | Login + roles + RLS | Hecho | [Login](docs/demo/01-login-web.png) · `node scripts/test-rls.mjs` (PASS) |
 | HU-04 | Plantas + mapa | Hecho | [Mapa/geocerca](docs/demo/03-planta-mapa.png) |
