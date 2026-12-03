@@ -6,7 +6,8 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test:geocerca": "npx --yes tsx src/lib/geocerca.test.ts"
   },
   "devDependencies": {
     "@sveltejs/adapter-vercel": "^5.6.3",

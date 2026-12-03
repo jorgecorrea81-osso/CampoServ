@@ -4,14 +4,16 @@ import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-/// Sustituir por las llaves PÚBLICAS del proyecto (anon). Nunca service role.
+/// URL de producción CampoServ (anon). Nunca service role.
+/// El APK de Release se generó con --dart-define apuntando a este mismo proyecto.
+/// Override local: --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...
 const supabaseUrl = String.fromEnvironment(
   'SUPABASE_URL',
-  defaultValue: 'https://TU_PROYECTO.supabase.co',
+  defaultValue: 'https://sumbrduacqqgipftztqj.supabase.co',
 );
 const supabaseAnonKey = String.fromEnvironment(
   'SUPABASE_ANON_KEY',
-  defaultValue: 'tu_anon_key',
+  defaultValue: '',
 );
 
 Future<void> main() async {

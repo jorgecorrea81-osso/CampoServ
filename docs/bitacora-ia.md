@@ -106,12 +106,17 @@ Error: solo se puede enviar a `jorgecorrea81@outlook.com` sin dominio verificado
 
 ---
 
-## 6. Pendiente / mejoras (fuera del MVP mínimo o polish)
+## 6. Defensa técnica (enlace)
+
+La explicación escrita de **RLS**, **Realtime** y **geocerca** está en [`defensa-tecnicas.md`](defensa-tecnicas.md).  
+Trazabilidad HU → código → evidencia: [`trazabilidad.md`](trazabilidad.md).
+
+## 7. Pendiente / mejoras
 
 - Video demo ≤ 5 minutos (entregable de rúbrica).
 - Historias opcionales HU-12…HU-19 si hay tiempo.
-- Estabilizar CI del APK o automatizar Releases.
-- Verificar dominio propio en Resend para correos a clientes reales.
+- Capturas adicionales de la app en el celular.
+- Dominio propio en Resend (opcional; no requerido para la demo free).
 
 ---
 
